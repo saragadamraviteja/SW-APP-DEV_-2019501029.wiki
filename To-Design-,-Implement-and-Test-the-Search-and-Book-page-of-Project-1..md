@@ -1,13 +1,13 @@
-# Design#:
+# Design
 
-User Interface:
+## User Interface:
 
-Search page:
+### Search page:
 
 1) There will be a search bar present in the login page where the user can search with ISBN, title and author name.
 2) The search result will be a list which will display the book name as per the request.
  
-Book page:
+### Book page:
 
 If any book from the previous search is selected then the following details of the books is displayed.
 
@@ -19,23 +19,23 @@ If any book from the previous search is selected then the following details of t
 6) Option to post rating and review. 
 
 
-Implementation:
+# Implementation:
 
 The following will be the implementation procedure which will be followed:
 
-Search:
+### Search:
 
 1) When the user enters a request in the search bar it will initiate a search query by calling a search function.
 2) The data related to the search will be fetched from the data base.
 3) The fetched data will be displayed in the form of a hyperlink which will redirect to the particular book page.
 
-Book Page:
+### Book Page:
 
 1) The ISBN number will be fetched from the URL.
 2) This ISBN is passed onto a book function which will get all the details of the particular book.
 3) The details fetched include Title,author and ISBN number.
 
-Reviews:
+### Reviews:
 
 1) All the ratings and reviews along with the username given on the book with that particular ISBN number will be fetched and displayed.
 2) There will be an option provided to provide ratings and reviews on the  particular book.
@@ -44,7 +44,7 @@ Reviews:
 5) If the user is giving the review for the first time on that particular book then the review will be stored into the review database.
 
 
-Testing:
+# Testing:
 
 Search 
 1) One test case with book name.
