@@ -25,9 +25,9 @@ The following will be the implementation procedure which will be followed:
 
 ### Search:
 
-1) When the user enters a request in the search bar it will initiate a search query by calling a search function.
+1) When the user enters a request in the search bar it will initiate a search query by calling a search function using app.route(/search).
 2) The data related to the search will be fetched from the data base.
-3) The fetched data will be displayed in the form of a hyperlink which will redirect to the particular book page.
+3) The fetched data will be displayed in the form of a hyperlink which will redirect to the particular book page.app
 
 ### Book Page:
 
